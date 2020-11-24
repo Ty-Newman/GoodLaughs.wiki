@@ -8,13 +8,13 @@ Minimum Viable Product Feature List
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't use certain features without logging in (creating laughs & likes)
 
-## 3. Chirps
+## 3. Laughs
 
-- Logged in users can create chirps
-- Users can view a list chirps on the homepage
-- Logged in users can edit existing chirps
+- Logged in users can post laughs
+- Users can view a feed of laughs on the homepage
+- Logged in users can edit their existing laughs
 
 ## 4. Likes
 
@@ -25,7 +25,12 @@ Minimum Viable Product Feature List
 
 - Users have a public profile of their own chirps
 
-## 6. Production README
+## 6. LaughBox (bookshelf)
+
+- Logged in users can store laughs in their LaughBox
+- Laughs in a user's LaughBox can be visible on their profile
+
+## 7. Production README
 
 - Brief explanation of what the app is and does
 - How to start development environment
@@ -36,6 +41,6 @@ Minimum Viable Product Feature List
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
 
-## 7. Bonus - Search Users
+## 8. Bonus - Search Users
 
 - Users can search for other users through text to see that user's profile
