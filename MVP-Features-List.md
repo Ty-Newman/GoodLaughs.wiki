@@ -12,25 +12,28 @@ Minimum Viable Product Feature List
 
 ## 3. Laughs
 
-- Logged in users can post laughs
+- Logged in users can post laughs (posts on feed when the laugh is stored in the LaughBox)
 - Users can view a feed of laughs on the homepage
 - Logged in users can edit their existing laughs
 
 ## 4. Rating
 
-- Logged in users can 'rate' laughs
-- The like/rating count is displayed for each laugh
+- Logged in users can 'rate' laughs: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 ) => #/5
+- Bow emoji ("like") for an outstanding laugh ( 🙇‍♂️ )
+- The bows count is displayed for each laugh
+- The LOLs average is displayed for each laugh
 
 ## 5. Dashboard and Profile
 
 - Users have a public profile of their own laughs
 
-## 6. LaughBox (bookshelf)
+## 6. LaughBox™️ (Bookshelf) **HIGH PRIORITY**
 
 - Logged in users can store laughs in their LaughBox
 - Laughs in a user's LaughBox can be visible on their profile
+- Logged in users can create your customized LaughBoxes
 
-## 7. Production README
+## 7. Production README (dupe??)
 
 - Brief explanation of what the app is and does
 - How to start development environment
@@ -44,6 +47,7 @@ Minimum Viable Product Feature List
 ## 8. Bonus - Search Users
 
 - Users can search for other users through text to see that user's profile
+- Users can search for tags(genre) and retrieve tagged laughs
 
 ## 9. Bonus - Follow
 
@@ -52,7 +56,7 @@ Minimum Viable Product Feature List
 
 ## 10. Bonus - Jokefeed+
 
-- Liked laughs of user's follows appear in feed of laughs / jokefeed
+- Liked (Bow'ed) laughs of user's follows appear in feed of laughs / jokefeed
 
 ## 11. Bonus - Video Embedding
 
