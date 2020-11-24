@@ -6,7 +6,7 @@ GoodLaughs, a GoodReads clone, is a social media application that allows users t
 publicly share short snippets of text that can be viewed and liked by other
 users.
 
-## [Feature List]
+## [MVP Feature List]
 
 List of features needed for the minimum viable product, MVP
 
@@ -29,7 +29,7 @@ Routes that return an HTML page that the user can interact with
 
 [Twitter]: https://twitter.com/
 
-[Feature List]: ./feature-list
+[Feature List]: ./MVP-Features-List
 
 [User Stories and Acceptance Criteria]: ./user-stories
 
