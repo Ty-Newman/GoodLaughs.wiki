@@ -18,12 +18,12 @@ Minimum Viable Product Feature List
 
 ## 4. Likes
 
-- Logged in users can 'like' chirps
-- The like count is displayed for each chirp
+- Logged in users can 'like' laughs
+- The like count is displayed for each laugh
 
 ## 5. Dashboard and Profile
 
-- Users have a public profile of their own chirps
+- Users have a public profile of their own laughs
 
 ## 6. LaughBox (bookshelf)
 
