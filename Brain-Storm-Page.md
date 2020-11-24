@@ -1,9 +1,10 @@
-Books
-Bookshelves
-Reviews
-Read Status (will read, have read, etc.)
-Bonus: Search across multiple models
-Bonus: Tags
+* Books
+* Bookshelves
+* Reviews
+
+* Read Status (will read, have read, etc.)
+* Bonus: Search across multiple models
+* Bonus: Tags
 
 What features are needed to make this an application that people would use?
 What features would be nice to have if the minimum viable product gets finished?
