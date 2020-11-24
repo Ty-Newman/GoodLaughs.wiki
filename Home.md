@@ -29,7 +29,7 @@ Routes that return an HTML page that the user can interact with
 
 [Twitter]: https://twitter.com/
 
-[Feature List]: ./MVP-Features-List
+[MVP Feature List]: ./MVP-Features-List
 
 [User Stories and Acceptance Criteria]: ./user-stories
 
