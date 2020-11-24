@@ -19,6 +19,7 @@ Minimum Viable Product Feature List
 ## 4. Rating (Reviews) ** HIGH PRIORITY **
 
 - Users can leave review of laughs
+> Optionally, users can comment on the review
 - Logged in users can 'rate' laughs: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 ) => #/5
 - Bow emoji ("like") for an outstanding laugh ( 🙇‍♂️ )
 - The bows count is displayed for each laugh
