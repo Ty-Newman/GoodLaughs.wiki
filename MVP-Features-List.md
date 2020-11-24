@@ -10,28 +10,29 @@ Minimum Viable Product Feature List
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating laughs & likes)
 
-## 3. Laughs
+## 3. Laughs (Books) ** HIGH PRIORITY **
 
 - Logged in users can post laughs (posts on feed when the laugh is stored in the LaughBox)
 - Users can view a feed of laughs on the homepage
 - Logged in users can edit their existing laughs
 
-## 4. Rating
+## 4. Rating (Reviews) ** HIGH PRIORITY **
 
+- Users can leave review of laughs
 - Logged in users can 'rate' laughs: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 ) => #/5
 - Bow emoji ("like") for an outstanding laugh ( 🙇‍♂️ )
 - The bows count is displayed for each laugh
 - The LOLs average is displayed for each laugh
 
-## 5. Dashboard and Profile
-
-- Users have a public profile of their own laughs
-
-## 6. LaughBox™️ (Bookshelf) **HIGH PRIORITY**
+## 5. LaughBox™️ (Bookshelf) **HIGH PRIORITY**
 
 - Logged in users can store laughs in their LaughBox
 - Laughs in a user's LaughBox can be visible on their profile
 - Logged in users can create your customized LaughBoxes
+
+## 6. Dashboard and Profile
+
+- Users have a public profile of their own laughs
 
 ## 7. Production README (dupe??)
 
