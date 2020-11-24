@@ -16,10 +16,10 @@ Minimum Viable Product Feature List
 - Users can view a feed of laughs on the homepage
 - Logged in users can edit their existing laughs
 
-## 4. Likes
+## 4. Rating
 
-- Logged in users can 'like' laughs
-- The like count is displayed for each laugh
+- Logged in users can 'rate' laughs
+- The like/rating count is displayed for each laugh
 
 ## 5. Dashboard and Profile
 
@@ -44,3 +44,20 @@ Minimum Viable Product Feature List
 ## 8. Bonus - Search Users
 
 - Users can search for other users through text to see that user's profile
+
+## 9. Bonus - Follow
+
+- Users may follow each other's profiles
+- User page that has list of what users this user follows
+
+## 10. Bonus - Jokefeed+
+
+- Liked laughs of user's follows appear in feed of laughs / jokefeed
+
+## 11. Bonus - Video Embedding
+
+- Video embedding for laughs
+
+## 12. Bonus - Laugh Reviews
+
+- Users may comment on laughs
