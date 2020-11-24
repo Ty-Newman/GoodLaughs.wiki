@@ -25,7 +25,7 @@ Minimum Viable Product Feature List
 - The bows count is displayed for each laugh
 - The LOLs average is displayed for each laugh
 
-## 5. LaughBox™️ (Bookshelf) **HIGH PRIORITY**
+## 5. LaughBox™️ (Bookshelf) ** HIGH PRIORITY **
 
 - Logged in users can store laughs in their LaughBox
 - Laughs in a user's LaughBox can be visible on their profile
