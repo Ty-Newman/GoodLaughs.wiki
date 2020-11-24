@@ -3,7 +3,7 @@ Welcome to the GoodLaughs wiki!
 This project will be based off of GoodReads.
 
 GoodLaughs, a GoodReads clone, is a social media application that allows users to
-publicly share short snippets of text that can be viewed and liked by other
+publicly share laughs (jokes, video clips, memes, Tik Tok clips, etc.) that can be viewed and liked by other
 users.
 
 ## [MVP Feature List]
