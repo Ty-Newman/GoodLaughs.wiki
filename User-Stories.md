@@ -19,7 +19,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 - Should this story include allowing a user to reset their password?
   - Not yet -- maybe in a future story
 - Should logging in use session-based or use token-based authentication?
-  - We will use session-based auth?
+  - We will use session-based auth.
 
 ### Acceptance Criteria
 
