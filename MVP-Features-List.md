@@ -15,6 +15,7 @@ Minimum Viable Product Feature List
 - Logged in users can post laughs (posts on feed when the laugh is stored in the LaughBox)
 - Users can view a feed of laughs on the homepage
 - Logged in users can edit their existing laughs
+- Logged in users can delete their existing laughs
 
 ## 4. Rating (Reviews) ** HIGH PRIORITY **
 
