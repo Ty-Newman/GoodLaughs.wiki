@@ -55,4 +55,19 @@ the same user more than once.
 > We don't need a separate index for `laughId` or `userId` because the index
 on `[laughId, userId]` adds it for us.
 
-> ##TODO : create a table for "LaughBox"
+## `LaughBox`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `name`            | string    | not null                  |
+| `userId`          | number    | not null, foreignKey      |
+| `laughId`         | number    | not null, foreignKey      |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- unique primary key on `id`
+- foreign key on `userId` connects to Users table on id
+- foreign key on `laughId` connects to Laughs table on id
+- Sequelize `hasMany` `Users` association
+- Sequelize `hasMany` `Laughs` association
