@@ -33,7 +33,7 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `hasMany` `Likes` association
 - Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
   
-## `Bows`
+## `Bows`(boolean) `Likes` (integer)
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -55,5 +55,5 @@ the same user more than once.
 > We don't need a separate index for `laughId` or `userId` because the index
 on `[laughId, userId]` adds it for us.
 
-##TODO : create a table for "LaughBox"
-##TODO : create a table for "Reviews"
+> ##TODO : create a table for "LaughBox"
+> ##TODO : create a table for "Reviews"
