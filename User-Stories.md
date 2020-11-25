@@ -164,6 +164,10 @@ As a **logged-in user**, I want to **be able to see the number of LOL emojis for
 As a **logged-in user**, I want to **be able to write a review of laughs**, so that I can **interact with a laugh**.
 As a **logged-in user**, I want to **be able to leave a comment on other users' reviews**, so that I can **share my take on the user's review**.
 
+## Edit a Review
+
+As a **logged-in user** I want to **be able to edit a review and show others that I have edited**, so that I can **correctly reflect my review on a laugh**.
+
 ## LaughBox (Derek)
 
 ...Questions and Acceptance Criteria
@@ -178,4 +182,3 @@ As a **logged-in user**, I want to **be able to see all the laughs for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
-...Questions and Acceptance Criteria
