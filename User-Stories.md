@@ -83,84 +83,98 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ## Demo User
 
-As a **first-time user who just wants to demo Bluebird**, I want to **be able to
+As a **first-time user who just wants to demo GoodLaughs**, I want to **be able to
 try out the site with a demo user login via a single button click on the login
-and signup form**, so that I can **access Bluebird without having to go through
-the trouble of creating a new account**.
+and signup form**, so that I can **access GoodLaughs without having to go through
+the trouble of creating a new account**. Then, a user will be directed to the landing page('/').
 
 ...Questions and Acceptance Criteria
 
 ## Logout
 
-As a **logged-in user**, I want to **logout via a button on the navigation
-bar**, so that I can **hide my account information to the rest of the users
-on this device**.
+As a **logged-in user**, I want to **logout via a link on the profile navigation dropdown**, so that I can **hide my account information to the rest of the users on this device**.
 
 ...Questions and Acceptance Criteria
 
-## See all the Chirps
+## See all the Laughs
 
-As a **logged-in user**, I want to **see all the chirps that users have made
-in Bluebird as a list on the homepage**, so that I can **see what are on other
-users' minds**.
+As a **logged-in user**, I want to **see all the laughs that users have made in GoodLaughs as a list on the homepage**, so that I can **see what other users find it funny**.
 
 ...Questions and Acceptance Criteria
 
-## Create a Chirp
+## Create a Laugh
 
-As a **logged-in user**, I want to **create a chirp via a form at the top of the
-homepage**, so that I can **tell others my current thoughts**.
-
-...Questions and Acceptance Criteria
-
-## Edit a Chirp
-
-As a **logged-in user**, I want to **be able to edit my own chirp that I created
-and show others that I edited it**, so that I can **better convey my thoughts
-and let others know that my thoughts may have changed**.
-
-As a **logged-in user**, I want to **see if chirps that other users made have
-been edited**, so that I can **see if there was a difference in their original
-chirp**.
+As a **logged-in user**, I want to **create a laugh via a form at the top of the homepage**, so that I can **share with others**.
 
 ...Questions and Acceptance Criteria
 
-## Delete a Chirp
+## Edit a Laugh
 
-As a **logged-in user**, I want to **be able to delete my own chirp**, so that I
-can **retract my thoughts from the rest of the users so none of the users in
-Bluebird can see it anymore, including myself**.
+As a **logged-in user**, I want to **be able to edit my own laugh that I created**, so that I can **correct mistakes while posting initially**.
 
 ...Questions and Acceptance Criteria
 
-## Like a Chirp
+## Delete a Laugh
 
-As a **logged-in user**, I want to **be able to like a chirp**, so that I
-can **convey my appreciation for a chirp to all other users**.
-
-...Questions and Acceptance Criteria
-
-## Unlike a Chirp
-
-As a **logged-in user**, I want to **be able to unlike a chirp**, so that I
-can **retract my appreciation for a chirp to all the other users**.
+As a **logged-in user**, I want to **be able to delete my own laugh**, so that I
+can **retract my laughs from the rest of the users so none of the users in
+GoodLaughs can see it anymore, including myself**.
 
 ...Questions and Acceptance Criteria
 
-## See number of likes for a Chirp
+## Bow a Laugh
 
-As a **logged-in user**, I want to **be able to see the number of likes for a
-single chirp**, so that I can **see how many other users liked this chirp**.
+As a **logged-in user**, I want to **be able to bow to a Laugh**, so that I
+can **convey my appreciation for a laugh to all other users**.
+
+...Questions and Acceptance Criteria
+
+## "Debow" a Laugh
+
+As a **logged-in user**, I want to **be able to remove bow from a laugh**, so that I
+can **retract my appreciation for a laugh to all the other users**.
+
+...Questions and Acceptance Criteria
+
+## See number of bows for a Laugh
+
+As a **logged-in user**, I want to **be able to see the number of bows for a
+single Laugh**, so that I can **see how many other users appreciated this laugh**.
+
+## Rate a Laugh
+
+As a **logged-in user**, I want to **be able to rate a laugh with LOL emojis(😂)**, so that I
+can **convey my appreciation for a laugh to all other users**.
+
+...Questions and Acceptance Criteria
+
+## Edit / Remove a Rate
+
+As a **logged-in user**, I want to **be able to edit and/or remove the number of LOL emojis from a laugh**, so that I
+can **correctly reflect my appreciation for a laugh to all the other users**.
+
+...Questions and Acceptance Criteria
+
+## See average rating for a Laugh
+
+As a **logged-in user**, I want to **be able to see the number of LOL emojis for a single Laugh**, so that I can **see how many other users appreciated this laugh**.
+
+## Review a Laugh
+
+As a **logged-in user**, I want to **be able to write a review of laughs**, so that I can **interact with a laugh**.
+As a **logged-in user**, I want to **be able to leave a comment on other users' reviews**, so that I can **share my take on the user's review**.
+
+## LaughBox (Derek)
 
 ...Questions and Acceptance Criteria
 
 ## User Profile Page
 
-As a **logged-in user**, I want to **be able to see all the chirps that I
-created**, so that I can **browse through all my thoughts I shared with the
-other users on Bluebird**.
+As a **logged-in user**, I want to **be able to see all the laughs that I
+created**, so that I can **browse through all my laughs I shared with the
+other users on GoodLaughs**.
 
-As a **logged-in user**, I want to **be able to see all the chirps for a single
+As a **logged-in user**, I want to **be able to see all the laughs for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
