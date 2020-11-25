@@ -47,7 +47,8 @@ Minimum Viable Product Feature List
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
 
-## Bonus Features (Potential Implementation) :
+
+## Bonus Features (Potential Implementations) :
 ### _Search User_
 - Users can search for other users through text to see that user's profile
 - Users can search for tags(genre) and retrieve tagged laughs
