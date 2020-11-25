@@ -67,6 +67,7 @@ on `[laughId, userId]` adds it for us.
 | `updatedAt`       | datetime  | not null                  |
 
 - unique primary key on `id`
+- name is the name of the LaughBox
 - foreign key on `userId` connects to Users table on id
 - foreign key on `laughId` connects to Laughs table on id
 - Sequelize `hasMany` `Users` association
