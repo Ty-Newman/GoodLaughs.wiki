@@ -13,9 +13,9 @@ Schema for PostgresQL using Sequelize ORM
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Chirps` association
+- Sequelize `hasMany` `Laughs` association
 - Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
+- Sequelize `belongsToMany` `Laughs` through `Likes` as `LikedLaughs` association
   
 ## `Laughs`
 
@@ -49,7 +49,7 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Laughs` association
 
-> unique index on `[laughId, userId]` will only not allow a chirp to be liked by
+> unique index on `[laughId, userId]` will only not allow a laugh to be liked by
 the same user more than once.
 
 > We don't need a separate index for `laughId` or `userId` because the index
