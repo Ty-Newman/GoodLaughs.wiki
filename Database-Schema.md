@@ -33,7 +33,7 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `hasMany` `Likes` association
 - Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
   
-## `Bows`(boolean) `Likes` (integer)
+## `Reviews` consist of `Bows`(boolean) `Likes` (integer)
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -56,4 +56,3 @@ the same user more than once.
 on `[laughId, userId]` adds it for us.
 
 > ##TODO : create a table for "LaughBox"
-> ##TODO : create a table for "Reviews"
