@@ -17,7 +17,7 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `hasMany` `Likes` association
 - Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
   
-## `Chirps`
+## `Laughs`
 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -33,24 +33,27 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `hasMany` `Likes` association
 - Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
   
-## `Likes`
+## `Bows`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `userId`          | integer   | not null, indexed, foreign key |
-| `chirpId`         | integer   | not null, indexed, foreign key |
+| `laughId`         | integer   | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `userId` references `Users` table
-- `chirpId` references `Chirps` table
-- unique index on `[chirpId, userId]`
+- `laughId` references `Laughs` table
+- unique index on `[laughId, userId]`
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Chirps` association
+- Sequelize `belongsTo` `Laughs` association
 
-> unique index on `[chirpId, userId]` will only not allow a chirp to be liked by
+> unique index on `[laughId, userId]` will only not allow a chirp to be liked by
 the same user more than once.
 
-> We don't need a separate index for `chirpId` or `userId` because the index
-on `[chirpId, userId]` adds it for us.
+> We don't need a separate index for `laughId` or `userId` because the index
+on `[laughId, userId]` adds it for us.
+
+##TODO : create a table for "LaughBox"
+##TODO : create a table for "Reviews"
