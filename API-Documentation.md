@@ -10,7 +10,6 @@ Resources:
 - [Laughs](#laughs)
 - [Ratings](#ratings)
 - [Reviews](#reviews)
-- ??
 
 ---
 
