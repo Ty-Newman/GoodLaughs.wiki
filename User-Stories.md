@@ -200,7 +200,15 @@ As a **logged-in user** I want to **be able to edit a review and show others tha
 
 ## LaughBox (Derek)
 
+As a **logged-in user**, I want to **be able to store my laughs in various ways**, so that I can **easily find them at a later time**
 ### Questions
+- **When** I store a laugh, do I need to create a LaughBox?
+    - You do have the option, however, you will have 3 default LaughBoxes to use.
+- **What** are the default LaughBoxes?
+    - You will be able to store Laughs in a Liked, Bowed, or Reviewed Laughbox.
+- **What** is a LaughBox?
+    - A LaughBox is a place to store laughs as a user. Your LaughBox can easily be accessed so you can see all of your saved Laughs.
+
 ### Acceptance Criteria
 
 ## User Profile Page
