@@ -8,10 +8,9 @@ Resources:
 
 - [Users](#users)
 - [Laughs](#laughs)
-- [LaughBoxes](#laughboxes)
-- [LaughBoxLaughs](#laughboxlaughs)
 - [Ratings](#ratings)
 - [Reviews](#reviews)
+- ??
 
 ---
 
@@ -98,23 +97,23 @@ otherwise.
 
 ---
 
-## Chirps
+## Laughs
 
-Endpoints for the `Chirps` resource:
+Endpoints for the `Laughs` resource:
 
-- [Retrieve All Chirps](#retrieve-all-chirps) - `GET /api/chirps`
-- [Retrieve a Single Chirp](#retrieve-a-single-chirp) - `GET /api/chirps/:id`
-- [Create a Chirp](#create-a-chirp) - `POST /api/chirps`
-- [Edit a Chirp](#edit-a-chirp) - `PUT /api/chirps/:id`
-- [Delete a Chirp](#delete-a-chirp) - `DELETE /api/chirps/:id`
+- [Retrieve All Laughs](#retrieve-all-laughs) - `GET /api/laughs`
+- [Retrieve a Single Laugh](#retrieve-a-single-laugh) - `GET /api/laughs/:id`
+- [Create a Laugh](#create-a-laugh) - `POST /api/laughs`
+- [Edit a Laugh](#edit-a-laugh) - `PUT /api/laughs/:id`
+- [Delete a Laugh](#delete-a-laugh) - `DELETE /api/laughs/:id`
 
 ---
 
-### Retrieve All Chirps
+### Retrieve All Laughs
 
-Retrieves all the chirps
+Retrieves all the laughs
 
-#### `GET /api/chirps`
+#### `GET /api/laughs`
 
 #### Query Parameters
 
@@ -122,93 +121,93 @@ Filters
 
 | Parameter | Type     | Description                                                           | Notes                               |
 | :-------- | :------- | :-------------------------------------------------------------------- | :---------------------------------- |
-| `limit`   | `number` | `limit` of how many chirps can be retrieved at one time               | optional, default of 20, max of 100 |
+| `limit`   | `number` | `limit` of how many laughs can be retrieved at one time               | optional, default of 20, max of 100 |
 | `cursor`  | `number` | a `cursor` for use in pagination, starting point of the list returned | optional                            |
 
 #### Returns
 
-Returns an array of [chirp object](#chirp-object)s if successful, and returns
+Returns an array of [laugh object](#laugh-object)s if successful, and returns
 an error otherwise
 
 ---
 
-### Retrieve a Single Chirp
+### Retrieve a Single Laugh
 
-Retrieves a single chirp with the specified id
+Retrieves a single laugh with the specified id
 
-#### `GET /api/chirps/:id`
+#### `GET /api/laughs/:id`
 
 #### Path Parameters
 
 | Parameter | Type | Description                   | Notes    |
 | :-------- | :--- | :---------------------------- | :------- |
-| `id`      | `ID` | `id` of the chirp to retrieve | required |
+| `id`      | `ID` | `id` of the laugh to retrieve | required |
 
 #### Returns
 
-Returns a [chirp object](#chirp-object) if successful, and returns an error
+Returns a [laugh object](#laugh-object) if successful, and returns an error
 otherwise.
 
 ---
 
-### Create a Chirp
+### Create a Laugh
 
-Creates a new chirp for the current user, **requires authentication with a
+Creates a new laugh for the current user, **requires authentication with a
 cookie**
 
-#### `POST /api/chirps`
+#### `POST /api/laughs`
 
 #### Body Parameters
 
 | Parameter |        Type        | Description                               | Notes    |
 | :-------- | :----------------: | :---------------------------------------- | :------- |
-| `body`    | non-empty `string` | message `body` of the chirp being created | required |
+| `body`    | non-empty `string` | message `body` of the laugh being created | required |
 
 #### Returns
 
-Returns the created [chirp object](#chirp-object) if successful, and returns an
+Returns the created [laugh object](#laugh-object) if successful, and returns an
 error otherwise.
 
 ---
 
-### Edit a Chirp
+### Edit a Laugh
 
-Edits an existing chirp of the current user, **requires authentication with a
+Edits an existing laugh of the current user, **requires authentication with a
 cookie**
 
-#### `PUT /api/chirps/:id`
+#### `PUT /api/laughs/:id`
 
 #### Path Parameters
 
 | Parameter | Type | Description               | Notes    |
 | :-------- | :--- | :------------------------ | :------- |
-| `id`      | `ID` | `id` of the chirp to edit | required |
+| `id`      | `ID` | `id` of the laugh to edit | required |
 
 #### Body Parameters
 
 | Parameter |        Type        | Description                              | Notes    |
 | :-------- | :----------------: | :--------------------------------------- | :------- |
-| `body`    | non-empty `string` | message `body` of the chirp being edited | required |
+| `body`    | non-empty `string` | message `body` of the laugh being edited | required |
 
 #### Returns
 
-Returns the edited [chirp object](#chirp-object) if successful, and returns an
+Returns the edited [laugh object](#laugh-object) if successful, and returns an
 error otherwise.
 
 ---
 
-### Delete a Chirp
+### Delete a Laugh
 
-Deletes an existing chirp of the current user, **requires authentication with a
+Deletes an existing laugh of the current user, **requires authentication with a
 cookie**
 
-#### `DELETE /api/chirps/:id`
+#### `DELETE /api/laughs/:id`
 
 #### Path Parameters
 
 | Parameter | Type | Description               | Notes    |
 | :-------- | :--- | :------------------------ | :------- |
-| `id`      | `ID` | `id` of the chirp to edit | required |
+| `id`      | `ID` | `id` of the laugh to edit | required |
 
 #### Returns
 
@@ -217,51 +216,100 @@ error otherwise.
 
 ---
 
-## Likes
+## Ratings
 
-Endpoints for the `Likes` resource:
+Endpoints for the `Ratings` resource:
 
-- [Like a Chirp](#like-a-chirp) - `POST /api/chirps/:id/likes`
-- [Unlike a Chirp](#unlike-a-chirp) - `DELETE /api/chirps/:id/likes`
+- [Rate a Laugh](#rate-a-laugh) - `POST /api/laughs/:id/ratings`
+- [Unrate a Laugh](#unrate-a-laugh) - `DELETE /api/laughs/:id/ratings`
 
 ---
 
-### Like a Chirp
+### Rate a Laugh
 
-Creates a like between the current user and the specified chirp that the user
-has not liked yet and did not create, **requires authentication with a cookie**
+Creates a rating between the current user and the specified laugh that the user
+has not rated yet and did not create, **requires authentication with a cookie**
 
-#### `POST /api/chirps/:id/likes`
+#### `POST /api/laughs/:id/ratings`
 
 #### Path Parameters
 
 | Parameter | Type | Description               | Notes    |
 | :-------- | :--- | :------------------------ | :------- |
-| `id`      | `ID` | `id` of the chirp to like | required |
+| `id`      | `ID` | `id` of the laugh to rate | required |
 
 #### Returns
 
-Returns the chirp liked as a [chirp object](#chirp-object) with the `liked` key
+Returns the laugh rated as a [laugh object](#laugh-object) with the `rating` key
 set to `true` if successful, and returns an error otherwise.
 
 ---
 
-### Unlike a Chirp
+### Unrate a Laugh
 
-Deletes a like between the current user and the specified chirp that the user
-has liked and did not create, **requires authentication with a cookie**
+Deletes a rating between the current user and the specified laugh that the user
+has rated and did not create, **requires authentication with a cookie**
 
-#### `DELETE /api/chirps/:id/likes`
+#### `DELETE /api/laughs/:id/ratings`
 
 #### Path Parameters
 
 | Parameter | Type | Description                 | Notes    |
 | :-------- | :--- | :-------------------------- | :------- |
-| `id`      | `ID` | `id` of the chirp to unlike | required |
+| `id`      | `ID` | `id` of the laugh to unrate | required |
 
 #### Returns
 
-Returns the chirp unliked as a [chirp object](#chirp-object) with the `liked`
+Returns the laugh unrated as a [laugh object](#laugh-object) with the `rating`
+key set to `false` if successful, and returns an error otherwise.
+
+---
+
+## Reviews
+
+Endpoints for the `Reviews` resource:
+
+- [Review a Laugh](#review-a-laugh) - `POST /api/laughs/:id/reviews`
+- [Unreview a Laugh](#unreview-a-laugh) - `DELETE /api/laughs/:id/reviews`
+
+---
+
+### Review a Laugh
+
+Creates a review between the current user and the specified laugh that the user
+has not reviewed yet and did not create, **requires authentication with a cookie**
+
+#### `POST /api/laughs/:id/reviews`
+
+#### Path Parameters
+
+| Parameter | Type | Description                 | Notes    |
+| :-------- | :--- | :-------------------------- | :------- |
+| `id`      | `ID` | `id` of the laugh to review | required |
+
+#### Returns
+
+Returns the laugh reviewed as a [laugh object](#laugh-object) with the `review` key
+set to `true` if successful, and returns an error otherwise.
+
+---
+
+### Unreview a Laugh
+
+Deletes a review between the current user and the specified laugh that the user
+has reviewed and did not create, **requires authentication with a cookie**
+
+#### `DELETE /api/laughs/:id/reviews`
+
+#### Path Parameters
+
+| Parameter | Type | Description                   | Notes    |
+| :-------- | :--- | :---------------------------- | :------- |
+| `id`      | `ID` | `id` of the laugh to unreview | required |
+
+#### Returns
+
+Returns the laugh unreviewed as a [laugh object](#laugh-object) with the `review`
 key set to `false` if successful, and returns an error otherwise.
 
 ---
@@ -295,7 +343,7 @@ key set to `false` if successful, and returns an error otherwise.
 }
 ```
 
-### Chirp Object
+### Laugh Object
 
 ```json
 {
@@ -303,12 +351,33 @@ key set to `false` if successful, and returns an error otherwise.
   "body": "Hello World!",
   "authorId": 1,
   "createdAt": "2020-10-18T20:26:34.256Z",
-  "updatedAt": "2020-10-18T20:26:34.256Z",
-  "Author": {
-    "id": 1,
-    "username": "zagreus"
-  },
-  "numLikes": 24,
-  "liked": false
+  "updatedAt": "2020-10-18T20:26:34.256Z"
+}
+```
+
+### Rating Object
+
+```json
+{
+  "id": 41,
+  "bows": true,
+  "lols": 4,
+  "userId": 3,
+  "laughId": 17,
+  "createdAt": "2020-10-18T20:26:34.256Z",
+  "updatedAt": "2020-10-18T20:26:34.256Z"
+}
+```
+
+### Review Object
+
+```json
+{
+  "id": 41,
+  "body": "Hello World!",
+  "userId": 1,
+  "laughId": 5,
+  "createdAt": "2020-10-18T20:26:34.256Z",
+  "updatedAt": "2020-10-18T20:26:34.256Z"
 }
 ```
