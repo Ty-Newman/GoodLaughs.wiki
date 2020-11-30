@@ -88,31 +88,41 @@ try out the site with a demo user login via a single button click on the login
 and signup form**, so that I can **access GoodLaughs without having to go through
 the trouble of creating a new account**. Then, a user will be directed to the landing page('/').
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## Logout
 
 As a **logged-in user**, I want to **logout via a link on the profile navigation dropdown**, so that I can **hide my account information to the rest of the users on this device**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## See all the Laughs
 
 As a **logged-in user**, I want to **see all the laughs that users have made in GoodLaughs as a list on the homepage**, so that I can **see what other users find it funny**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## Create a Laugh
 
 As a **logged-in user**, I want to **create a laugh via a form at the top of the homepage**, so that I can **share with others**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## Edit a Laugh
 
 As a **logged-in user**, I want to **be able to edit my own laugh that I created**, so that I can **correct mistakes while posting initially**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## Delete a Laugh
 
@@ -120,57 +130,78 @@ As a **logged-in user**, I want to **be able to delete my own laugh**, so that I
 can **retract my laughs from the rest of the users so none of the users in
 GoodLaughs can see it anymore, including myself**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## Bow a Laugh
 
 As a **logged-in user**, I want to **be able to bow to a Laugh**, so that I
 can **convey my appreciation for a laugh to all other users**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## "Debow" a Laugh
 
 As a **logged-in user**, I want to **be able to remove bow from a laugh**, so that I
 can **retract my appreciation for a laugh to all the other users**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
+
 
 ## See number of bows for a Laugh
 
 As a **logged-in user**, I want to **be able to see the number of bows for a
 single Laugh**, so that I can **see how many other users appreciated this laugh**.
 
+### Questions
+### Acceptance Criteria
+
 ## Rate a Laugh
 
 As a **logged-in user**, I want to **be able to rate a laugh with LOL emojis(😂)**, so that I
 can **convey my appreciation for a laugh to all other users**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
 
 ## Edit / Remove a Rate
 
 As a **logged-in user**, I want to **be able to edit and/or remove the number of LOL emojis from a laugh**, so that I
 can **correctly reflect my appreciation for a laugh to all the other users**.
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
 
 ## See average rating for a Laugh
 
 As a **logged-in user**, I want to **be able to see the number of LOL emojis for a single Laugh**, so that I can **see how many other users appreciated this laugh**.
+
+### Questions
+### Acceptance Criteria
 
 ## Review a Laugh
 
 As a **logged-in user**, I want to **be able to write a review of laughs**, so that I can **interact with a laugh**.
 As a **logged-in user**, I want to **be able to leave a comment on other users' reviews**, so that I can **share my take on the user's review**.
 
+### Questions
+### Acceptance Criteria
+
 ## Edit a Review
 
 As a **logged-in user** I want to **be able to edit a review and show others that I have edited**, so that I can **correctly reflect my review on a laugh**.
 
+### Questions
+### Acceptance Criteria
+
 ## LaughBox (Derek)
 
-...Questions and Acceptance Criteria
+### Questions
+### Acceptance Criteria
 
 ## User Profile Page
 
@@ -182,3 +213,5 @@ As a **logged-in user**, I want to **be able to see all the laughs for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
+### Questions
+### Acceptance Criteria
