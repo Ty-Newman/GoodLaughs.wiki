@@ -8,35 +8,31 @@ Minimum Viable Product Feature List
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating laughs & likes)
+- Users can't use main features without logging in
 
-## 3. Laughs (Books) ** HIGH PRIORITY **
+## 3. Laughs
 
-- Logged in users can post laughs (posts on feed when the laugh is stored in the LaughBox)
+- Logged in users can post laughs (posts on the feed when the laugh is stored in a LaughBox™️)
 - Users can view a feed of laughs on the homepage
 - Logged in users can edit their existing laughs
 - Logged in users can delete their existing laughs
 
-## 4. LaughBox™️ (Bookshelf) ** HIGH PRIORITY **
+## 4. LaughBox™️
 
-- Logged in users can store laughs in their LaughBox
-- Laughs in a user's LaughBox can be visible on their profile
-- Logged in users can create your customized LaughBoxes
+- Logged in users can store laughs in their LaughBox™️
+- Laughs in a user's LaughBox™️ can be visible on their profile
+- Logged in users can create your customized LaughBox™️
 
-## 5. Reviews ** HIGH PRIORITY **
+## 5. Reviews
 
 - Users can leave reviews on laughs
 > Optionally, users can comment on the review
-- Users can 'rate' laughs: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 )
-> The LOLs average is displayed for each laugh
-- Users can 'like' laughs: Bow emoji (🙇‍♂️) for an outstanding laugh
-> The bows count is displayed for each laugh
+- Users can 'rate' laughs on a scale: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 )
+> The LOL average is displayed on each laugh
+- Users can 'like' laughs (🙇‍♂️) for an outstanding laugh
+> The bows count is displayed on each laugh
 
-## 6. Dashboard and Profile
-
-- Users have a public profile of their own laughs
-
-## 7. Production README
+## 6. Production README
 
 - Brief explanation of what the app is and does
 - How to start development environment
@@ -48,7 +44,11 @@ Minimum Viable Product Feature List
 - Code snippets to highlight the best code
 
 
-## Bonus Features (Potential Implementations) :
+## ** Bonus Features ** :
+
+### _Dashboard and Profile_
+- Users have a public profile of their own laughs
+
 ### _Search User_
 - Users can search for other users through text to see that user's profile
 - Users can search for tags(genre) and retrieve tagged laughs
@@ -56,11 +56,11 @@ Minimum Viable Product Feature List
 ### _Follow User_
 
 - Users may follow each other's profiles / LaughBoxes
-- User page displays a list of following users
+- User page displays a list of users they follow
 
 ### _Jokefeed+_
 
-- Laughs with bows (🙇‍♂️) of user's follows appear in feed on homepage
+- Laughs with bows (🙇‍♂️) of user's follows appear in the feed on the homepage
 
 ### _Video Embedding_
 
