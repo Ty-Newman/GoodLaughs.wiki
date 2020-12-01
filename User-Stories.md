@@ -198,7 +198,7 @@ As a **logged-in user** I want to **be able to edit a review and show others tha
 ### Questions
 ### Acceptance Criteria
 
-## LaughBox (Derek)
+## LaughBox
 
 As a **logged-in user**, I want to **be able to store my laughs in various ways**, so that I can **easily find them at a later time**
 ### Questions
