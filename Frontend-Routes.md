@@ -20,19 +20,19 @@ Sign Up page
 
 Authentication required to access
 
-Navigation bar, list of chirps, chirp creation form, chirp edit form, chirp
-delete button, chirp like/unlike button
+Navigation bar, list of laughs, laugh creation form, laugh edit form, laugh
+delete button, a create/delete laugh review button
 
 ### API Routes Used
 
-- [`GET /api/chirps`](./API-Documentation#retrieve-all-chirps)
-- [`POST /api/chirps`](./API-Documentation#create-a-chirp)
-- [`POST /api/chirps/:id/likes`](./API-Documentation#like-a-chirp)
-- [`DELETE /api/chirps/:id/likes`](./API-Documentation#unlike-a-chirp)
-- [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
-- [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
+- [`GET /api/laughs`](./API-Documentation#retrieve-all-laughs)
+- [`POST /api/laughs`](./API-Documentation#create-a-laugh)
+- [`POST /api/laughs/:id/reviews`](./API-Documentation#review-a-laugh)
+- [`DELETE /api/laughs/:id/reviews`](./API-Documentation#delete-a-review)
+- [`PUT /api/laughs/:id`](./API-Documentation#edit-a-laugh)
+- [`DELETE /api/laughs/:id`](./API-Documentation#delete-a-laugh)
 
-## `/chirps/:id`
+## `/laughs/:id`
 
 Authentication required to access
 
@@ -41,8 +41,8 @@ delete button, chirp like/unlike button
 
 ### API Routes Used
 
-- [`GET /api/chirps`](./API-Documentation#retrieve-a-single-chirp)
-- [`POST /api/chirps/:id/likes`](./API-Documentation#like-a-chirp)
-- [`DELETE /api/chirps/:id/likes`](./API-Documentation#unlike-a-chirp)
-- [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
-- [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
+- [`GET /api/laughs`](./API-Documentation#retrieve-a-single-chirp)
+- [`POST /api/laughs/:id/reviews`](./API-Documentation#like-a-chirp)
+- [`DELETE /api/laughs/:id/reviews`](./API-Documentation#unlike-a-chirp)
+- [`PUT /api/laughs/:id`](./API-Documentation#edit-a-chirp)
+- [`DELETE /api/laughs/:id`](./API-Documentation#delete-a-chirp)
