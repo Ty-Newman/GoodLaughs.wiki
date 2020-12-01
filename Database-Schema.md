@@ -15,7 +15,6 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 
 - unique index on `username`
 - unique index on `email`
-
 - Sequelize `hasMany` `Laughs` association
 - Sequelize `hasMany` `LaughBoxes` association
 - Sequelize `hasMany` `Ratings` association
@@ -36,8 +35,11 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 - unique index on `[body, authorUserId]`
 
 - Sequelize `belongsTo` `Users` association
+- Sequelize `belongsToMany` `LaughBoxLaughs` association
 - Sequelize `hasMany` `LaughBoxLaughs` association
+- Sequelize `belongsTo` `Ratings` association
 - Sequelize `hasMany` `Ratings` association
+- Sequelize `belongsTo` `Reviews` association
 - Sequelize `hasMany` `Reviews` association
 
 > unique index on `[body, userId]` will only allow a laugh to be created by the same user once.
@@ -58,8 +60,7 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 - name is the name of the LaughBox
 
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Laughs` association
-- Sequelize `hasMany` `Laughs` association
+- Sequelize `hasMany` `LaughsBoxLaughs` association
 
 > unique index on `[name, userId]` will only allow a laughbox of a particular name
 to be created by the same user once.
@@ -82,9 +83,9 @@ on `[name, userId]` adds it for us.
 - foreign key on `laughBoxId` connects to LaughBoxes table on id
 - unique index on `[laughId, laughBoxId]`
 
+- Sequelize `belongsToMany` `Laughs` association
 - Sequelize `hasMany` `Laughs` association
 - Sequelize `hasMany` `LaughBoxes` association
-- ??
 
 > unique index on `[laughId, laughBoxId]` will only allow a laugh to be added to
 a laughbox once.
@@ -111,7 +112,6 @@ on `[laughId, laughBoxId]` adds it for us.
 
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Laughs` association
-- ??
 
 > unique index on `[laughId, userId]` will only not allow a laugh to be liked by
 the same user once.
@@ -138,7 +138,6 @@ on `[laughId, userId]` adds it for us.
 
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Laughs` association
-- ?? Sequelize `belongsToMany` `Laughs` through `Likes` as `LikedLaughs` association - can a laugh (book) have many users?
 
 > unique index on `[laughId, userId]` will only allow a laugh to be liked by
 the same user once.
