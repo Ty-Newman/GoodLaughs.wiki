@@ -48,7 +48,7 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 |:-----------------:|:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null, unique (with userId) |
-| `userId`          | number    | not null, indexed, foreignKey  |
+| `userId`          | integer   | not null, indexed, foreignKey  |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
@@ -125,8 +125,8 @@ on `[laughId, userId]` adds it for us.
 |:-----------------:|:---------:|:-------------------------:|
 | `id`              | integer   | not null, primary key     |
 | `body`            | string    | not null                  |
-| `userId`          | number    | not null, foreignKey      |
-| `laughId`         | number    | not null, foreignKey      |
+| `userId`          | integer   | not null, foreignKey      |
+| `laughId`         | integer   | not null, foreignKey      |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
