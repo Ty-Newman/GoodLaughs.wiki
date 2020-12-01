@@ -33,10 +33,10 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 - `authorUserId` references `Users` table id
 - index on `authorId`
 - unique index on `[body, authorUserId]`
-
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Ratings` association
 - Sequelize `hasMany` `Reviews` association
+- Sequelize `hasMany` `LaughBoxLaughs` association
 - Sequelize `belongsToMany` `LaughBoxes` through `LaughBoxLaughs` as `LaughsInLaughBox` association
 
 > unique index on `[body, userId]` will only allow a laugh to be created by the same user once.
@@ -55,6 +55,7 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 - unique index on `[name, userId]`
 - foreign key on `userId` connects to Users table on id
 - name is the name of the LaughBox
+- Sequelize `hasMany` `LaughBoxLaughs` association
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsToMany` `Laughs` through `LaughBoxLaughs` as `LaughsInLaughBox` association 
 
@@ -78,6 +79,8 @@ on `[name, userId]` adds it for us.
 - foreign key on `laughId` connects to Laughs table on id
 - foreign key on `laughBoxId` connects to LaughBoxes table on id
 - unique index on `[laughId, laughBoxId]`
+- Sequelize `belongsTo` `Laughs`
+- Sequelize `belongsTo` `LaughBoxes`
 
 > unique index on `[laughId, laughBoxId]` will only allow a laugh to be added to
 a laughbox once.
@@ -101,7 +104,6 @@ on `[laughId, laughBoxId]` adds it for us.
 - `laughId` references `Laughs` table
 - unique index on `[laughId, userId]`
 - 'lols' is 1 to 5
-
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Laughs` association
 
@@ -127,7 +129,6 @@ on `[laughId, userId]` adds it for us.
 - unique index on `[laughId, userId]`
 - foreign key on `userId` connects to Users table on id
 - foreign key on `laughId` connects to Laughs table on id
-
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Laughs` association
 
