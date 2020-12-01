@@ -36,8 +36,8 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Ratings` association
 - Sequelize `hasMany` `Reviews` association
-- Sequelize `hasMany` `LaughBoxLaughs` association
-- Sequelize `belongsToMany` `LaughBoxes` through `LaughBoxLaughs` as `LaughsInLaughBox` association
+- Sequelize `hasMany` `LaughBoxes` association
+- Sequelize `belongsToMany` `LaughBoxLaughs` through `LaughBoxLaughs` as `LaughsInLaughBox` association
 
 > unique index on `[body, userId]` will only allow a laugh to be created by the same user once.
  
