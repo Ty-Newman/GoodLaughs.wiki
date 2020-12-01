@@ -268,8 +268,8 @@ key set to `false` if successful, and returns an error otherwise.
 
 Endpoints for the `Reviews` resource:
 
-- [Review a Laugh](#review-a-laugh) - `FETCH(/api/laughs/:id/reviews)`
-- [Unreview a Laugh](#unreview-a-laugh) - `FETCH(/api/laughs/:id/reviews)`
+- [Review a Laugh](#review-a-laugh) - `POST /api/laughs/:id/reviews`
+- [Unreview a Laugh](#unreview-a-laugh) - `DELETE /api/laughs/:id/reviews`
 
 ---
 
@@ -278,7 +278,8 @@ Endpoints for the `Reviews` resource:
 Creates a review between the current user and the specified laugh that the user
 has not reviewed yet and did not create, **requires authentication with a cookie**
 
-#### `FETCH(/api/laughs/:id/reviews)`
+#### `POST /api/laughs/:id/reviews`
+#### `fetch(/api/laughs/:id/reviews)`
 
 #### Path Parameters
 
@@ -298,7 +299,8 @@ set to `true` if successful, and returns an error otherwise.
 Deletes a review between the current user and the specified laugh that the user
 has reviewed and did not create, **requires authentication with a cookie**
 
-#### `FETCH(/api/laughs/:id/reviews)`
+#### `DELETE /api/laughs/:id/reviews`
+#### `fetch(/api/laughs/:id/review)`
 
 #### Path Parameters
 
