@@ -25,7 +25,7 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 | column name          | data type | details                        |
 |:--------------------:|:---------:|:------------------------------:|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
+| `body`               | string    | not null, indexed              |
 | `authorUserId`       | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
@@ -49,7 +49,7 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 | column name       | data type | details                        |
 |:-----------------:|:---------:|:------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `name`            | string    | not null, unique (with userId) |
+| `name`            | string    | not null, indexed, unique      |
 | `userId`          | integer   | not null, indexed, foreignKey  |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
@@ -121,14 +121,14 @@ on `[laughId, userId]` adds it for us.
 
 ## `Reviews`
 
-| column name       | data type | details                   |
-|:-----------------:|:---------:|:-------------------------:|
-| `id`              | integer   | not null, primary key     |
-| `body`            | string    | not null                  |
-| `userId`          | integer   | not null, foreignKey      |
-| `laughId`         | integer   | not null, foreignKey      |
-| `createdAt`       | datetime  | not null                  |
-| `updatedAt`       | datetime  | not null                  |
+| column name       | data type | details                       |
+|:-----------------:|:---------:|:-----------------------------:|
+| `id`              | integer   | not null, primary key         |
+| `body`            | string    | not null                      |
+| `userId`          | integer   | not null, indexed, foreignKey |
+| `laughId`         | integer   | not null, indexed, foreignKey |
+| `createdAt`       | datetime  | not null                      |
+| `updatedAt`       | datetime  | not null                      |
 
 - unique primary key on `id`
 - name is the name of the LaughBox
