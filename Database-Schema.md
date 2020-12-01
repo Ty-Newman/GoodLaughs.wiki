@@ -1,6 +1,6 @@
 Schema for PostgresQL using Sequelize ORM
 
-This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, Reviews
+This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, and Reviews
 
 ## `Users`
 
