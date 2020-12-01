@@ -1,5 +1,5 @@
-The Goodlaughs API is organized around REST. Our API has predictable resource
-oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded
+The Goodlaughs API is organized around REST. Our API has predictable
+resource-oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded
 responses, and uses standard HTTP response codes and verbs.
 
 API routes are not user-facing and should only be used by developers.
@@ -278,7 +278,7 @@ Endpoints for the `Reviews` resource:
 Creates a review between the current user and the specified laugh that the user
 has not reviewed yet and did not create, **requires authentication with a cookie**
 
-#### `POST /api/laughs/:id/reviews`
+#### `FETCH /api/laughs/:id/reviews`
 
 #### Path Parameters
 
@@ -298,7 +298,7 @@ set to `true` if successful, and returns an error otherwise.
 Deletes a review between the current user and the specified laugh that the user
 has reviewed and did not create, **requires authentication with a cookie**
 
-#### `DELETE /api/laughs/:id/reviews`
+#### `FETCH /api/laughs/:id/reviews`
 
 #### Path Parameters
 
