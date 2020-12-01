@@ -23,16 +23,19 @@ Minimum Viable Product Feature List
 - Laughs in a user's LaughBox™️ can be visible on their profile
 - Logged in users can create your customized LaughBox™️
 
-## 5. Reviews
+## 5. Ratings
 
-- Users can leave reviews on laughs
-> Optionally, users can comment on the review
-- Users can 'rate' laughs on a scale: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 )
+- Users can 'like' laughs on a 1-5 scale: out of 5 LOL emojis ( 😂 😂 😂 😂 😂 )
 > The LOL average is displayed on each laugh
-- Users can 'like' laughs (🙇‍♂️) for an outstanding laugh
+- Users can 'superlike' laughs with a bow (🙇‍♂️) for an outstanding laugh
 > The bows count is displayed on each laugh
 
-## 6. Production README
+## 6. Reviews
+
+- Users can leave reviews on laughs
+> This can function as a comment on the review
+
+## 7. Production README
 
 - Brief explanation of what the app is and does
 - How to start development environment
