@@ -119,8 +119,8 @@ on `[laughId, userId]` adds it for us.
 |:-----------------:|:---------:|:-----------------------------:|
 | `id`              | integer   | not null, primary key         |
 | `body`            | string    | not null                      |
-| `userId`          | integer   | not null, indexed, foreignKey |
-| `laughId`         | integer   | not null, indexed, foreignKey |
+| `userId`          | integer   | not null, foreignKey          |
+| `laughId`         | integer   | not null, foreignKey          |
 | `createdAt`       | datetime  | not null                      |
 | `updatedAt`       | datetime  | not null                      |
 
@@ -131,9 +131,3 @@ on `[laughId, userId]` adds it for us.
 - foreign key on `laughId` connects to Laughs table on id
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Laughs` association
-
-> unique index on `[laughId, userId]` will only allow a laugh to be liked by
-the same user once.
-
-> We don't need a separate index for `laughId` or `userId` because the index
-on `[laughId, userId]` adds it for us.
