@@ -26,12 +26,12 @@ This project has 6 tables: Users, Laughs, LaughBoxes, LaughBoxLaughs, Ratings, R
 |:--------------------:|:---------:|:------------------------------:|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null, indexed              |
-| `authorUserId`       | integer   | not null, indexed, foreign key |
+| `userId`       | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `authorUserId` references `Users` table id
-- index on `authorId`
+- `userId` references `Users` table id
+- index on `userId`
 - unique index on `[body, authorUserId]`
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Ratings` association
