@@ -15,7 +15,7 @@ Resources:
 Endpoints for the `Reviews` resource:
 
 - [Get All Reviews](#get-all-reviews) - `GET /api/reviews`
-- [Get a Review](#get-a-review) - `GET /api/reviews:id`
+- [Get a Review](#get-a-review) - `GET /api/reviews/:id`
 - [Get All Reviews on a Single Laugh](#get-single-laugh-all-reviews) - `GET /api/laughs/:id/reviews`
 - [Review a Laugh](#review-a-laugh) - `POST /api/laughs/:id/reviews`
 - [Update a Review](#update-a-review) - `PUT /api/laughs/:id/reviews`
@@ -45,7 +45,7 @@ Returns an array of [review object](#review-object)s if successful, and returns 
 
 ### Get a Review
 
-Retrieves a single review with the specified id
+Retrieves a single review of the specified id
 
 #### `GET /api/reviews/:id`
 #### `fetch(/api/reviews/:id)`
@@ -64,7 +64,7 @@ Returns a [review object](#review-object) if successful, and returns an error ot
 
 ### Get All Reviews on a Single Laugh
 
-Retrieves all reviews on a single laugh
+Retrieves all reviews on a single laugh of the specified laugh id
 
 #### `GET /api/laughs/:id/reviews`
 #### `fetch(/api/laughs/:id/reviews)`
@@ -77,14 +77,14 @@ Retrieves all reviews on a single laugh
 
 #### Returns
 
-Returns the reviews on the laugh as a [review object](#review-object), and returns an error otherwise.
+Returns an array of [review objects](#review-object) if successful, and returns an error otherwise.
 
 ---
 
 ### Review a Laugh
 
-Creates a review between the current user and the specified laugh that the user
-has not reviewed yet **requires authentication with a cookie**
+Creates a review between the current user on the specified laugh id
+**requires authentication with a cookie**
 
 #### `POST /api/laughs/:id/reviews`
 #### `fetch(/api/laughs/:id/reviews)`
@@ -97,13 +97,14 @@ has not reviewed yet **requires authentication with a cookie**
 
 #### Returns
 
-Returns the review as a [review object](#review-object) if successful, and returns an error otherwise.
+Returns a [review object](#review-object) if successful, and returns an error otherwise.
 
 ---
 
 ### Update a Review
 
-Updates a review between the current user and the specified review **requires authentication with a cookie**
+Updates a review by the current user on the specified review
+**requires authentication with a cookie**
 
 #### `PUT /api/laughs/:id/reviews`
 #### `fetch(/api/laughs/:id/reviews)`
@@ -122,7 +123,8 @@ Returns the review as a [review object](#review-object) if successful, and retur
 
 ### Unreview a Laugh
 
-Deletes a review between the current user and the specified laugh **requires authentication with a cookie**
+Deletes a specified review by the current user on a specified laugh
+**requires authentication with a cookie**
 
 #### `DELETE /api/laughs/:idLaugh/reviews/:idReview`
 #### `fetch(/api/laughs/:id/reviews/:idReview)`
@@ -136,7 +138,7 @@ Deletes a review between the current user and the specified laugh **requires aut
 
 #### Returns
 
-Returns a message if successful, and returns an error otherwise.
+Returns a success message if successful, and returns an error otherwise.
 
 ---
 
