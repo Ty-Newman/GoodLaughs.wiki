@@ -49,6 +49,9 @@ Minimum Viable Product Feature List
 
 ## ** Bonus Features ** :
 
+### _Share a Laughbox_
+- Users can share laughboxes by a link
+
 ### _Dashboard and Profile_
 - Users have a public profile of their own laughs
 
