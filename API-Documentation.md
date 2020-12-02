@@ -149,7 +149,7 @@ Returns a success message if successful, and returns an error otherwise.
 ```json
 {
   "id": 41,
-  "body": "Hello World!",
+  "body": "Hello World! This is a funny joke.",
   "userId": 1,
   "laughId": 5,
   "createdAt": "2020-10-18T20:26:34.256Z",
