@@ -83,7 +83,7 @@ Returns an array of [review objects](#review-object) if successful, and returns 
 
 ### Review a Laugh
 
-Creates a review between the current user on the specified laugh id
+Creates a review between the current user on the specified laugh id  
 **requires authentication with a cookie**
 
 #### `POST /api/laughs/:id/reviews`
@@ -103,7 +103,7 @@ Returns a [review object](#review-object) if successful, and returns an error ot
 
 ### Update a Review
 
-Updates a review by the current user on the specified review
+Updates a review by the current user on the specified review  
 **requires authentication with a cookie**
 
 #### `PUT /api/laughs/:id/reviews`
@@ -123,11 +123,11 @@ Returns the review as a [review object](#review-object) if successful, and retur
 
 ### Unreview a Laugh
 
-Deletes a specified review by the current user on a specified laugh
+Deletes a specified review by the current user on a specified laugh  
 **requires authentication with a cookie**
 
 #### `DELETE /api/laughs/:idLaugh/reviews/:idReview`
-#### `fetch(/api/laughs/:id/reviews/:idReview)`
+#### `fetch(/api/laughs/:idLaugh/reviews/:idReview)`
 
 #### Path Parameters
 
