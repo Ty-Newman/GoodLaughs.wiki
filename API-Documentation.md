@@ -16,7 +16,7 @@ Endpoints for the `Reviews` resource:
 
 - [Get All Reviews](#get-all-reviews) - `GET /api/reviews`
 - [Get a Review](#get-a-review) - `GET /api/reviews:id`
-- [Get All Reviews on a Single Laugh]#(get-single-laugh-all-reviews) - `GET /api/laughs/:id/reviews`
+- [Get All Reviews on a Single Laugh](#get-single-laugh-all-reviews) - `GET /api/laughs/:id/reviews`
 - [Review a Laugh](#review-a-laugh) - `POST /api/laughs/:id/reviews`
 - [Update a Review](#update-a-review) - `PUT /api/laughs/:id/reviews`
 - [Unreview a Laugh](#unreview-a-laugh) - `DELETE /api/laughs/:idLaugh/reviews/:idReview`
